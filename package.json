@@ -1,0 +1,22 @@
+{
+  "name": "napcat-plugin-echo",
+  "plugin": "群聊复读",
+  "version": "1.0.0",
+  "main": "index.mjs",
+  "type": "module",
+  "description": "群聊复读机 NapCat 插件，连续多人发同一句话后跟着复读",
+  "author": "BK",
+  "napcat": {
+    "tags": ["娱乐", "群聊"],
+    "minVersion": "4.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "napcat-types": "latest"
+  },
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  }
+}
